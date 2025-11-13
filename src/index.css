@@ -1,1 +1,12 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
 @import "tailwindcss";
+
+:root {
+  --btn-bg-color: #ffce22;
+  --btn-bg-hover-color: #ffd84d;
+}
+
+* {
+  @apply leading-[130%] font-normal text-[14px];
+  font-family: "Montserrat", sans-serif;
+}
